@@ -1,4 +1,5 @@
 # 04 – VPC – Virtual Private Cloud
+<img width="1270" height="490" alt="image" src="https://github.com/user-attachments/assets/b2cb4583-a653-45b9-bb4f-33ae06f79a6c" />
 
 **Category:** 🌐 Networking
 
@@ -41,3 +42,11 @@ aws ec2 describe-route-tables
 ## 📝 Practice
 - Build a custom VPC with 2 public and 2 private subnets across 2 AZs, IGW, NAT Gateway and a bastion host.
 - ⚠️ Delete or stop resources after the lab to avoid charges.
+
+## Task_1
+<img width="1119" height="569" alt="image" src="https://github.com/user-attachments/assets/f3f538ea-9328-426e-bf99-c4deff79cd03" />
+
+## Task_2
+<img width="1188" height="582" alt="image" src="https://github.com/user-attachments/assets/4f6d6772-2a57-472d-a4a9-4dc16bdfb233" />
+
+
